@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard | SchoolPath</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">S</span><span><strong>SchoolPath</strong><small>YOUR LEARNING JOURNEY</small></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#dashboard"><span class="nav-icon">DB</span>Dashboard</a>
+        <a href="#profile"><span class="nav-icon">SP</span>Student profile</a>
+        <a href="#courses"><span class="nav-icon">EC</span>Enrolled courses</a>
+        <a href="#progress"><span class="nav-icon">LP</span>Learning progress</a>
+        <a href="#lessons"><span class="nav-icon">CL</span>Completed lessons</a>
+        <a href="#quizzes"><span class="nav-icon">QS</span>Quiz scores</a>
+      </nav>
+      <a class="logout" href="login.html"><span class="nav-icon">-&gt;</span>Log out</a>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar" id="dashboard">
+        <div><p class="eyebrow">MONDAY, JUNE 23, 2025</p><h1>Welcome back, Azeez!</h1><p class="muted">A little progress each day adds up to big results.</p></div>
+        <a class="account-chip" href="#profile"><span class="avatar">AR</span><span><strong>Azeez Ridiwant</strong><small>STUDENT ACCOUNT</small></span></a>
+      </header>
+
+      <section class="welcome-row">
+        <div><p class="eyebrow">YOUR LEARNING OVERVIEW</p><h2>Make today count.</h2><p class="muted">You are building a strong learning habit. Keep going!</p></div>
+        <a class="button button-light" href="#courses">Explore courses <span aria-hidden="true">&rarr;</span></a>
+      </section>
+
+      <section class="stats-grid" aria-label="Learning summary">
+        <article class="stat-card mint-card"><p class="card-label">Overall progress</p><div class="stat-value">65<span>%</span></div><div class="progress-track"><span style="width:65%"></span></div><p class="small-note">11 of 18 concepts mastered</p></article>
+        <article class="stat-card amber-card"><p class="card-label">Study time this week</p><div class="stat-value">12<span>h</span> 00<span>m</span></div><p class="small-note">2 hours above your weekly goal</p></article>
+        <article class="stat-card streak-card"><div class="streak-heading"><div><p class="card-label">Study streak</p><p class="small-note">Stay consistent - every day counts</p></div><strong>5 days</strong></div><div class="week-days" aria-label="Study activity Monday through Sunday"><span class="day done"><b>M</b><small>23</small></span><span class="day done"><b>T</b><small>24</small></span><span class="day done"><b>W</b><small>25</small></span><span class="day"><b>T</b><small>26</small></span><span class="day done"><b>F</b><small>27</small></span><span class="day done"><b>S</b><small>28</small></span><span class="day"><b>S</b><small>29</small></span></div></article>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading"><div><p class="eyebrow">KEEP LEARNING</p><h2>Your courses</h2></div><a class="text-link" href="#courses">View all courses <span aria-hidden="true">&rarr;</span></a></div>
+        <div class="course-grid">
+          <a class="course-card" href="#courses"><div class="course-art art-blue"><span>01</span><strong>NUMBERS<br>SENSE</strong></div><h3>Number Sense</h3><div class="course-meta"><span>3 of 11 lessons</span><span>27%</span></div><div class="progress-track"><span style="width:27%"></span></div></a>
+          <a class="course-card" href="#courses"><div class="course-art art-green"><span>02</span><strong>ALGEBRA<br>FOUNDATIONS</strong></div><h3>Algebra</h3><div class="course-meta"><span>6 of 11 lessons</span><span>55%</span></div><div class="progress-track"><span style="width:55%"></span></div></a>
+          <a class="course-card" href="#courses"><div class="course-art art-peach"><span>03</span><strong>DATA<br>STORIES</strong></div><h3>Data Management</h3><div class="course-meta"><span>3 of 11 lessons</span><span>27%</span></div><div class="progress-track"><span style="width:27%"></span></div></a>
+        </div>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="panel summary-panel"><div class="section-heading"><div><p class="eyebrow">RECENT RESULTS</p><h2>Quiz scores</h2></div><a class="text-link" href="#quizzes">See all</a></div><div class="table-wrap"><table><thead><tr><th>Quiz</th><th>Date</th><th>Status</th><th>Score</th></tr></thead><tbody><tr><td>Fractions</td><td>Jun 18, 2025</td><td><span class="pill pill-mint">Mastered</span></td><td><strong>91%</strong></td></tr><tr><td>Decimals</td><td>Jun 16, 2025</td><td><span class="pill pill-blue">In progress</span></td><td><strong>75%</strong></td></tr><tr><td>Ratios</td><td>Jun 12, 2025</td><td><span class="pill pill-amber">Review</span></td><td><strong>68%</strong></td></tr></tbody></table></div></div>
+        <aside class="next-card"><p class="eyebrow">UP NEXT</p><h2>Fractions practice</h2><p>Pick up where you left off and finish the lesson.</p><div class="next-detail"><span class="next-icon">N</span><span><strong>Equivalent fractions</strong><small>Number Sense · 12 min</small></span></div><a class="button button-primary" href="#lessons">View lessons <span aria-hidden="true">&rarr;</span></a></aside>
+      </section>
+
+      <section class="section-block anchor-section" id="courses">
+        <div class="section-heading"><div><p class="eyebrow">CURRENT TERM</p><h2>Enrolled courses <span class="heading-count">04</span></h2></div><span class="status-note">4 courses enrolled</span></div>
+        <div class="course-grid course-grid-page">
+          <article class="course-card"><div class="course-art art-blue"><span>01</span><strong>NUMBERS<br>SENSE</strong></div><h3>Number Sense</h3><p class="course-description">Build confidence with fractions, decimals, and number operations.</p><div class="course-meta"><span>3 of 11 lessons</span><span>27%</span></div><div class="progress-track"><span style="width:27%"></span></div><a class="text-link" href="#lessons">Open course <span aria-hidden="true">&rarr;</span></a></article>
+          <article class="course-card"><div class="course-art art-green"><span>02</span><strong>ALGEBRA<br>FOUNDATIONS</strong></div><h3>Algebra</h3><p class="course-description">Explore patterns, expressions, and the language of algebra.</p><div class="course-meta"><span>6 of 11 lessons</span><span>55%</span></div><div class="progress-track"><span style="width:55%"></span></div><a class="text-link" href="#lessons">Open course <span aria-hidden="true">&rarr;</span></a></article>
+          <article class="course-card"><div class="course-art art-peach"><span>03</span><strong>DATA<br>STORIES</strong></div><h3>Data Management</h3><p class="course-description">Organize, represent, and interpret information.</p><div class="course-meta"><span>3 of 11 lessons</span><span>27%</span></div><div class="progress-track"><span style="width:27%"></span></div><a class="text-link" href="#lessons">Open course <span aria-hidden="true">&rarr;</span></a></article>
+          <article class="course-card"><div class="course-art art-lilac"><span>04</span><strong>SHAPE &amp;<br>SPACE</strong></div><h3>Geometry</h3><p class="course-description">Learn about shapes, measurement, and spatial reasoning.</p><div class="course-meta"><span>6 of 11 lessons</span><span>55%</span></div><div class="progress-track"><span style="width:55%"></span></div><a class="text-link" href="#lessons">Open course <span aria-hidden="true">&rarr;</span></a></article>
+        </div>
+      </section>
+
+      <section class="anchor-section" id="progress">
+        <div class="section-heading"><div><p class="eyebrow">YOUR LEARNING JOURNEY</p><h2>Learning progress</h2></div><span class="status-note">Updated today</span></div>
+        <section class="progress-overview"><div class="progress-circle"><div><strong>65%</strong><small>OVERALL</small></div></div><div><p class="eyebrow">YOU ARE MAKING STEADY PROGRESS</p><h2>11 concepts mastered</h2><p class="muted">You have completed 18 lessons and have 26 more to explore.</p><div class="inline-stats"><span><strong>18</strong> lessons completed</span><span><strong>12h</strong> study time this week</span><span><strong>5</strong> day streak</span></div></div></section>
+        <section class="panel progress-panel"><div class="section-heading"><div><p class="eyebrow">SUBJECT BREAKDOWN</p><h2>Progress by course</h2></div></div><div class="subject-list"><div class="subject-row"><span class="subject-dot dot-blue"></span><div class="subject-name"><strong>Number Sense</strong><small>3 of 11 lessons completed</small></div><div class="wide-progress"><div class="progress-track"><span style="width:27%"></span></div></div><strong class="percent">27%</strong></div><div class="subject-row"><span class="subject-dot dot-green"></span><div class="subject-name"><strong>Algebra</strong><small>6 of 11 lessons completed</small></div><div class="wide-progress"><div class="progress-track"><span style="width:55%"></span></div></div><strong class="percent">55%</strong></div><div class="subject-row"><span class="subject-dot dot-peach"></span><div class="subject-name"><strong>Data Management</strong><small>3 of 11 lessons completed</small></div><div class="wide-progress"><div class="progress-track"><span style="width:27%"></span></div></div><strong class="percent">27%</strong></div><div class="subject-row"><span class="subject-dot dot-lilac"></span><div class="subject-name"><strong>Geometry</strong><small>6 of 11 lessons completed</small></div><div class="wide-progress"><div class="progress-track"><span style="width:55%"></span></div></div><strong class="percent">55%</strong></div></div></section>
+        <section class="panel goal-panel"><div><p class="eyebrow">WEEKLY STUDY GOAL</p><h2>12 of 10 hours</h2><p class="muted">You have already reached your weekly study goal. Nicely done!</p></div><div class="goal-meter"><div class="goal-meter-fill"></div></div></section>
+      </section>
+
+      <section class="section-block anchor-section" id="lessons">
+        <div class="lesson-summary"><div><p class="eyebrow">LESSONS COMPLETED</p><strong class="big-number">18</strong><span class="muted"> lessons so far</span></div><div class="lesson-summary-side"><span class="summary-mark">18</span><span><strong>Keep your momentum</strong><small>You completed 4 lessons this week.</small></span></div></div>
+        <section class="panel lesson-panel"><div class="section-heading"><div><p class="eyebrow">YOUR ACHIEVEMENTS</p><h2>Recent lessons</h2></div><span class="status-note">18 total</span></div><div class="lesson-list"><article class="lesson-row"><span class="lesson-check">01</span><div class="lesson-name"><strong>Comparing fractions</strong><small>Number Sense · 14 min</small></div><span class="lesson-date">Jun 18, 2025</span><span class="pill pill-mint">Completed</span></article><article class="lesson-row"><span class="lesson-check">02</span><div class="lesson-name"><strong>Introduction to decimals</strong><small>Number Sense · 18 min</small></div><span class="lesson-date">Jun 16, 2025</span><span class="pill pill-mint">Completed</span></article><article class="lesson-row"><span class="lesson-check">03</span><div class="lesson-name"><strong>Patterns and expressions</strong><small>Algebra · 16 min</small></div><span class="lesson-date">Jun 14, 2025</span><span class="pill pill-mint">Completed</span></article><article class="lesson-row"><span class="lesson-check">04</span><div class="lesson-name"><strong>Reading data displays</strong><small>Data Management · 12 min</small></div><span class="lesson-date">Jun 12, 2025</span><span class="pill pill-mint">Completed</span></article><article class="lesson-row"><span class="lesson-check">05</span><div class="lesson-name"><strong>Area and perimeter</strong><small>Geometry · 20 min</small></div><span class="lesson-date">Jun 10, 2025</span><span class="pill pill-mint">Completed</span></article></div></section>
+      </section>
+
+      <section class="section-block anchor-section" id="quizzes">
+        <div class="quiz-stats"><article class="panel quiz-stat"><p class="eyebrow">AVERAGE SCORE</p><strong>82<span>%</span></strong><small>Across all completed quizzes</small></article><article class="panel quiz-stat"><p class="eyebrow">QUIZZES TAKEN</p><strong>12</strong><small>Across 4 enrolled courses</small></article><article class="panel quiz-stat"><p class="eyebrow">PERSONAL BEST</p><strong>98<span>%</span></strong><small>Geometry · Shapes and angles</small></article></div>
+        <section class="panel quiz-panel"><div class="section-heading"><div><p class="eyebrow">ASSESSMENT HISTORY</p><h2>All quiz results</h2></div><span class="status-note">12 quizzes</span></div><div class="table-wrap"><table class="quiz-table"><thead><tr><th>Quiz</th><th>Course</th><th>Date</th><th>Status</th><th>Score</th></tr></thead><tbody><tr><td>Fractions</td><td>Number Sense</td><td>Jun 18, 2025</td><td><span class="pill pill-mint">Mastered</span></td><td><div class="score-cell"><span class="score-track"><i style="width:91%"></i></span><strong>91%</strong></div></td></tr><tr><td>Decimals</td><td>Number Sense</td><td>Jun 16, 2025</td><td><span class="pill pill-blue">In progress</span></td><td><div class="score-cell"><span class="score-track"><i style="width:75%"></i></span><strong>75%</strong></div></td></tr><tr><td>Ratios</td><td>Number Sense</td><td>Jun 12, 2025</td><td><span class="pill pill-amber">Review</span></td><td><div class="score-cell"><span class="score-track"><i style="width:68%"></i></span><strong>68%</strong></div></td></tr><tr><td>Expressions</td><td>Algebra</td><td>Jun 10, 2025</td><td><span class="pill pill-mint">Mastered</span></td><td><div class="score-cell"><span class="score-track"><i style="width:88%"></i></span><strong>88%</strong></div></td></tr><tr><td>Shapes and angles</td><td>Geometry</td><td>Jun 06, 2025</td><td><span class="pill pill-mint">Mastered</span></td><td><div class="score-cell"><span class="score-track"><i style="width:98%"></i></span><strong>98%</strong></div></td></tr></tbody></table></div></section>
+      </section>
+
+      <section class="section-block anchor-section" id="profile">
+        <div class="profile-hero"><div class="profile-avatar">AR</div><div><p class="eyebrow">STUDENT SINCE SEPTEMBER 2024</p><h2>Azeez Ridiwant</h2><p class="muted">Grade 8 learner · Toronto, Canada</p></div><span class="pill pill-mint">Active student</span></div>
+        <div class="content-grid profile-content"><article class="panel"><div class="section-heading"><div><p class="eyebrow">PERSONAL DETAILS</p><h2>Profile information</h2></div><span class="status-note">Demo profile</span></div><dl class="detail-list"><div><dt>Full name</dt><dd>Azeez Ridiwant</dd></div><div><dt>Email address</dt><dd>azeez.ridiwant@example.com</dd></div><div><dt>Grade level</dt><dd>Grade 8</dd></div><div><dt>School</dt><dd>Lead City Learning Centre</dd></div><div><dt>Learning goal</dt><dd>Study for 30 minutes each day</dd></div></dl></article><aside class="panel profile-side"><p class="eyebrow">AT A GLANCE</p><h2>Your learning</h2><div class="mini-stat"><strong>4</strong><span>enrolled courses</span></div><div class="mini-stat"><strong>18</strong><span>completed lessons</span></div><div class="mini-stat"><strong>82%</strong><span>average quiz score</span></div><a class="text-link" href="#progress">View learning progress <span aria-hidden="true">&rarr;</span></a></aside></div>
+      </section>
+      <footer class="page-footer">SchoolPath <span>Learning at your own pace.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
