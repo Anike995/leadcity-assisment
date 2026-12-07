@@ -162,3 +162,72 @@ td strong{font-size:10px}
 @media(max-width:1000px){.app-shell{grid-template-columns:190px minmax(0,1fr);padding:12px;gap:12px}.sidebar{top:12px;height:calc(100vh - 24px);padding:20px 12px}.stats-grid{grid-template-columns:1fr 1fr}.streak-card{grid-column:1/-1}.bottom-grid{grid-template-columns:1fr}.next-card{min-height:180px}.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.app-shell{display:block;padding:10px}.sidebar{position:static;height:auto;min-height:0;margin-bottom:10px;padding:12px;border-radius:14px}.brand{padding:0 3px 12px}.main-nav{display:flex;gap:5px;overflow-x:auto;padding-bottom:2px}.main-nav a{min-width:max-content;min-height:38px;padding:0 9px}.nav-icon{width:21px;height:21px;flex-basis:21px}.logout{display:none}.topbar{min-height:76px;padding:14px;border-radius:14px}.topbar h1{font-size:18px}.topbar .muted{max-width:255px}.account-chip{gap:7px}.account-chip>span:last-child{display:none}.avatar{width:34px;height:34px}.main-area{gap:12px}.welcome-row{min-height:120px;padding:18px;border-radius:14px}.welcome-row h2{font-size:20px}.welcome-row:after{right:-75px}.button{padding:0 11px;font-size:10px}.stats-grid{gap:9px}.stat-card{min-height:128px;padding:14px}.stat-value{font-size:24px}.streak-card{grid-column:1/-1}.week-days{margin-top:15px;gap:5px}.day{height:35px}.section-heading h2{font-size:15px}.course-grid,.course-grid-page{gap:9px}.course-card{padding:9px;border-radius:12px}.course-art{height:70px;padding:8px}.course-card h3{font-size:12px;margin:9px 0}.course-meta{font-size:8px}.bottom-grid{gap:10px}.panel{padding:14px}.summary-panel{padding:14px 10px}.summary-panel th,.summary-panel td{padding:9px 6px;font-size:9px}.pill{min-width:0;padding:5px 7px;font-size:8px}.next-card{padding:15px}.page-footer{font-size:8px}.profile-hero{padding:16px;gap:12px}.profile-avatar{width:52px;height:52px;border-radius:14px}.profile-hero h2{font-size:17px}.profile-hero>.pill{font-size:8px}.content-grid{grid-template-columns:1fr;gap:10px}.profile-content .panel{padding:16px}.detail-list>div{grid-template-columns:115px 1fr;gap:10px}.progress-overview{padding:17px;gap:16px}.progress-circle{width:94px;height:94px;flex-basis:94px}.progress-circle:before{inset:8px}.progress-circle strong{font-size:20px}.progress-overview h2{font-size:16px}.inline-stats{gap:9px 15px;margin-top:12px}.subject-row{grid-template-columns:9px minmax(110px,1fr) 35px;gap:8px;min-height:58px}.wide-progress{display:none}.percent{font-size:9px}.goal-panel{align-items:flex-start;flex-direction:column}.goal-meter{width:100%}.lesson-summary{padding:16px}.lesson-row{grid-template-columns:30px minmax(110px,1fr) 75px;gap:8px;padding:8px 0}.lesson-date{font-size:8px}.lesson-row .pill{grid-column:2;justify-self:start;margin-top:-3px}.quiz-stats{gap:8px}.quiz-stat{min-height:115px;padding:12px}.quiz-stat strong{font-size:24px}.quiz-stat small{font-size:8px}.quiz-panel{padding:15px 10px}.quiz-table{min-width:590px}}
 @media(max-width:390px){.welcome-row{align-items:flex-start;flex-direction:column}.welcome-row:after{right:-120px}.course-grid,.course-grid-page{grid-template-columns:1fr}.course-art{height:90px}.course-grid-page .course-art{height:110px}.week-days{gap:4px}.day{font-size:8px}.profile-hero>.pill{display:none}.account-chip{display:none}}
+
+/* Phone layout refinements */
+@media(max-width:680px){
+  html,body{max-width:100%;overflow-x:hidden}
+  .app-shell{width:100%;padding:10px}
+  .main-area,.anchor-section,.section-block,.panel,.course-card{min-width:0}
+  .sidebar{margin-bottom:12px}
+  .main-nav{scrollbar-width:thin;scroll-snap-type:x proximity}
+  .main-nav a{min-height:42px;scroll-snap-align:start}
+  .topbar{align-items:flex-start;gap:10px}
+  .topbar>div{min-width:0}
+  .topbar .muted{max-width:none}
+  .welcome-row>div{min-width:0}
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-card{min-width:0}
+  .streak-card{grid-column:1/-1}
+  .section-heading{align-items:flex-start;flex-wrap:wrap;gap:8px}
+  .section-heading>div{min-width:0}
+  .course-grid,.course-grid-page{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .course-meta{flex-wrap:wrap}
+  .table-wrap{max-width:100%;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+  .progress-overview{align-items:flex-start}
+  .progress-overview>div:last-child{min-width:0}
+  .profile-hero{align-items:flex-start;flex-wrap:wrap}
+  .profile-hero>div:nth-child(2){min-width:0;flex:1}
+  .profile-hero>.pill{margin-left:64px}
+  .detail-list>div{grid-template-columns:minmax(90px,.75fr) minmax(0,1.25fr)}
+  .detail-list dd{overflow-wrap:anywhere}
+  .lesson-summary{align-items:flex-start;flex-wrap:wrap}
+  .lesson-summary-side{min-width:0}
+  .lesson-row{grid-template-columns:30px minmax(0,1fr);gap:8px;padding:12px 0}
+  .lesson-name{min-width:0}
+  .lesson-date{grid-column:2;font-size:10px}
+  .lesson-row .pill{grid-column:2;justify-self:start;margin:0}
+  .quiz-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quiz-stat:last-child{grid-column:1/-1}
+  .page-footer{gap:8px;flex-wrap:wrap}
+  .login-page{display:block;min-height:100vh;padding:12px}
+  .login-layout{width:100%;grid-template-columns:minmax(0,1fr);gap:12px}
+  .auth-panel{grid-area:auto}
+  .login-story{min-height:0;padding:20px}
+  .login-story-copy{padding:24px 0 20px}
+  .login-story-copy h1{font-size:clamp(25px,7vw,32px)}
+  .login-panel{width:100%;padding:22px}
+  .login-intro{margin-bottom:20px}
+  .login-panel form{gap:14px}
+  .login-field,.login-options{font-size:12px}
+  .login-field input{height:48px;font-size:16px}
+  .login-submit{min-height:46px;font-size:13px}
+  .login-demo-note,.login-bottom{font-size:11px}
+}
+@media(max-width:390px){
+  .app-shell{padding:8px}
+  .topbar{padding:12px}
+  .topbar h1{font-size:16px}
+  .topbar .eyebrow{font-size:8px}
+  .stats-grid{grid-template-columns:1fr}
+  .streak-card{grid-column:auto}
+  .stat-card{min-height:112px}
+  .course-grid,.course-grid-page{grid-template-columns:1fr}
+  .course-art,.course-grid-page .course-art{height:92px}
+  .progress-overview{flex-direction:column}
+  .progress-circle{align-self:center}
+  .quiz-stats{grid-template-columns:1fr}
+  .quiz-stat:last-child{grid-column:auto}
+  .login-page{padding:8px}
+  .login-story,.login-panel{padding:18px}
+  .login-options{align-items:flex-start;flex-wrap:wrap}
+}
